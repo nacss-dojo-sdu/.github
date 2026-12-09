@@ -4,13 +4,15 @@ The **National Association of Cyber Security Students — Southern Delta Univers
 
 > *"According to the laws of aerodynamics, the bumblebee cannot fly. Its body is too heavy and its wings are too small. But the bumblebee doesn't know this, so it flies anyway."*
 
-**Forging elite cyber defenders through rigorous research, innovation, and operational excellence.**
+## Forging elite cyber defenders through rigorous research, innovation, and operational excellence.
 
 ---
 
 ## The Doctrine
 
-We don't build on casual. We source from the best organisations in the world — their ranges, their courses, their standards, their certifications — and we hold ourselves to their bar.
+### We don't build on casual.
+
+We source from the best organisations in the world — their ranges, their courses, their standards, their certifications — and we hold ourselves to their bar.
 
 We are not consumers of technology. We are students measured against global standards, not local comfort. The syllabus is the floor. It is not the ceiling.
 
@@ -54,7 +56,9 @@ We are not consumers of technology. We are students measured against global stan
 
 ## The Path, Briefly
 
-Our path is the **Shugyō (修行)** — the disciplined training journey, walked bottom-up: from the silicon, to the web, and into agentic AI.
+Our path is the **Shugyō (修行)** — the disciplined training journey, walked bottom-up.
+
+<h3 align="center"><em>"From the silicon, to the web, and into agentic AI."</em></h3>
 
 - **Pre-requisites** — foundations first: mathematics, physics, communication, and the keyboard.
 - **Pre-beginner** — TryHackMe · OverTheWire · picoCTF
@@ -69,6 +73,6 @@ Our path is the **Shugyō (修行)** — the disciplined training journey, walke
 
 The dojo's internal workings — its law, its ranks, its index, its events — are the association's own. What is public is the standard it trains to.
 
-**Like the bumblebee, we fly anyway.**
+<h4 align="center">Like the bumblebee, we fly anyway.</h4>
 
 *— nacss-dojo-sdu*
