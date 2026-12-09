@@ -22,35 +22,37 @@ We are not consumers of technology. We are students measured against global stan
 
 ### Ranges & Platforms
 
-- ✅ **pwn.college** (Arizona State University) — low-level systems security; the belt ladder our members climb.
-- ✅ **TryHackMe** — the Pre-Security path and guided rooms where beginners first get their hands dirty.
-- ✅ **Hack The Box** — real machines to attack, from Starting Point to the advanced boxes.
-- ✅ **OverTheWire** — the Bandit and Natas wargames; Linux and web fundamentals learned by playing.
-- ✅ **picoCTF** (Carnegie Mellon University) — the beginner CTF ground.
-- ✅ **PortSwigger Web Security Academy** — web security labs from the makers of Burp Suite, Apprentice to Practitioner.
-- ✅ **CryptoHack** — gamified cryptography challenges.
-- ✅ **CyberDefenders** — blue-team labs for the defensive side.
-- ✅ **LetsDefend** — a simulated SOC for detection and response.
+- ✅ **pwn.college**
+- ✅ **TryHackMe**
+- ✅ **Hack The Box**
+- ✅ **OverTheWire**
+- ✅ **picoCTF**
+- ✅ **PortSwigger Web Security Academy**
+- ✅ **CryptoHack**
+- ✅ **CyberDefenders**
+- ✅ **LetsDefend**
 
 ### Universities & Institutes
 
-- ✅ **Harvard University** — CS50's Introduction to Computer Science and CS50's Introduction to Cybersecurity.
-- ✅ **MIT** — 6.004 Computation Structures, through MIT OpenCourseWare.
-- ✅ **Stanford University** — CS329Z, Engineering AI Agents.
-- ✅ **Nand2Tetris** (Hebrew University of Jerusalem) — a computer built from logic gates up.
-- ✅ **The Linux Foundation** — Introduction to Linux (LFS101x) and the LFCS certification.
-- ✅ **Cisco Networking Academy (Netacad)** — networking, and NDG Linux Unhatched.
-- ✅ **IETF** — the RFCs themselves, read at the source.
-- ✅ **OWASP** — the open standard for web-application security.
-- ✅ **CERT/CC** (Carnegie Mellon University, SEI) — the vulnerability knowledge base.
+- ✅ **Harvard University**
+- ✅ **MIT**
+- ✅ **Stanford University**
+- ✅ **Nand2Tetris**
+- ✅ **The Linux Foundation**
+- ✅ **Cisco Networking Academy**
+- ✅ **IETF**
+- ✅ **OWASP**
+- ✅ **CERT/CC**
 
 ### Industry & Standards
 
-- ✅ **Professor Messer** — free CompTIA A+, Network+ and Security+ training.
-- ✅ **Mozilla** — MDN Web Docs, the web's own reference.
-- ✅ **Google** — web.dev; the Cybersecurity Professional Certificate; and Google Cloud's Professional Agentic Architect Certification.
-- ✅ **GitHub** — the GitHub Certified: Agentic AI Developer certification (exam GH-600).
-- ✅ **DeepLearning.AI** — the Agentic AI course.
+- ✅ **Professor Messer**
+- ✅ **Mozilla — MDN**
+- ✅ **Google**
+- ✅ **GitHub**
+- ✅ **DeepLearning.AI**
+
+<sub>Every source, with the full details — [the sourcing list](RESOURCES.md).</sub>
 
 ---
 
