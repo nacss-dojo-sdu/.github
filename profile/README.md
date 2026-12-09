@@ -4,6 +4,14 @@
 
 ---
 
+## Why a Dojo
+
+The bumblebee was told it cannot fly — its body too heavy, its wings too small. It flies anyway. A chapter like ours has been told the same thing, in other words.
+
+That is why this house is a **dojo**, and not a club: a place of disciplined training, where ability is built rep by rep until the impossible becomes routine. And the training itself has a name — **Shugyō (修行)**, the old word for a warrior's journey of practice: the path every member walks, step by step, from the silicon to the web.
+
+---
+
 ## The Doctrine
 
 ### We don't build on casual.
@@ -56,16 +64,15 @@ We are not consumers of technology. We are students measured against global stan
 
 Our path is the **Shugyō (修行)** — the disciplined training journey, walked bottom-up.
 
-<h3 align="center"><em>"From the silicon, to the web, and into agentic AI."</em></h3>
+<h3 align="center"><em>"From the silicon, to the web."</em></h3>
 
-- **Pre-requisites** — foundations first: mathematics, physics, communication, and the keyboard.
-- **Pre-beginner** — TryHackMe · OverTheWire · picoCTF
-- **Step 1 — Computing Fundamentals** — Harvard (CS50) · MIT (6.004) · Nand2Tetris · pwn.college
-- **Step 2 — Operating Systems** — Linux Foundation · Cisco Netacad · pwn.college
-- **Step 3 — Networks** — Cisco Netacad · Professor Messer · IETF
-- **Step 4 — The Web** — PortSwigger · MDN · web.dev · OWASP
-- **Step 5 — Security Basics** — OWASP · CERT/CC · PortSwigger · Hack The Box
-- **The Agentic Branch** — DeepLearning.AI · Stanford · MIT · Harvard · GitHub · Google Cloud
+- **Pre-requisites**
+- **Pre-beginner**
+- **Step 1 — Computing Fundamentals**
+- **Step 2 — Operating Systems**
+- **Step 3 — Networks**
+- **Step 4 — The Web**
+- **Step 5 — Security Basics**
 
 ---
 
