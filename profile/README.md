@@ -71,4 +71,4 @@ The dojo's internal workings — its law, its ranks, its index, its events — a
 
 **Like the bumblebee, we fly anyway.**
 
-*— nacss-dojo-sdu · Founded by Comrade Miracle Omokaro, Director of Research & Innovation*
+*— nacss-dojo-sdu*
