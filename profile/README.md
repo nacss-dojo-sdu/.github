@@ -1,7 +1,4 @@
-# NACSS DOJO SDU
-
-**The National Association of Cyber Security Students — Southern Delta University Chapter.**
-Ozoro, Delta State, Nigeria.
+<p align="center"><img src="banner.svg" alt="NACSS DOJO SDU — National Association of Cyber Security Students, Southern Delta University Chapter, Ozoro, Nigeria" width="100%"></p>
 
 > *"According to the laws of aerodynamics, the bumblebee cannot fly. Its body is too heavy and its wings are too small. But the bumblebee doesn't know this, so it flies anyway."*
 
