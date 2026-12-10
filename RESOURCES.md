@@ -4,8 +4,8 @@ The association's learning resources: the platforms, courses, labs, curricula an
 
 *This is a living document. It is never finished: as the dojo adopts new learning resources, they land here. Additions arrive by pull request or commit, and the version bumps under the same SemVer rules as the Roadmap — PATCH for fixes and link repairs, MINOR for new resources and branches, MAJOR for restructuring.*
 
-**Version:** v0.3.0
-**Last updated:** 2026-12-09
+**Version:** v0.3.1
+**Last updated:** 2026-12-10
 
 ---
 
@@ -32,7 +32,7 @@ The association's learning resources: the platforms, courses, labs, curricula an
 - [ ] **[CS50's Introduction to Computer Science](https://harvardonline.harvard.edu/course/cs50-introduction-computer-science)** — Harvard's famous first course in computer science; its problem sets are Step 1 hands-on work.
 - [ ] **[Nand2Tetris](https://www.nand2tetris.org)** — the Hebrew University course that builds a computer from logic gates up; Step 1's project is a working CPU built in it.
 - [ ] **[MIT OpenCourseWare 6.004 — Computation Structures](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2009/)** — MIT's free courseware on how computation is structured, Step 1's theory spine.
-- [ ] **Introduction to Git and GitHub** [link to be verified] — the version-control primer inside Step 1 (not compulsory).
+- [ ] **[Introduction to Git and GitHub](https://www.coursera.org/learn/introduction-git-github)** — Google's version-control primer on Coursera, inside Step 1 (not compulsory).
 - [ ] **[Google Cybersecurity Professional Certificate](https://www.coursera.org/professional-certificates/google-cybersecurity)** — Google's entry-level professional certificate on Coursera; Step 1's certification.
 
 ## Branch-offs from Step 1 — Agentic AI
@@ -91,6 +91,6 @@ The association's learning resources: the platforms, courses, labs, curricula an
 ## Reading & Culture
 
 - [ ] **[Project Euler](https://projecteuler.net)** — programming-and-mathematics problems; the ground of the monthly Math Wars.
-- [ ] **The Web Application Hacker's Handbook** [link to be verified] — Stuttard & Pinto's classic web-hacking text (Wiley); a monthly read matched to the web phase.
+- [ ] **[The Web Application Hacker's Handbook, 2nd Edition](https://www.oreilly.com/library/view/the-web-application/9781118026472/)** — Stuttard & Pinto's classic web-hacking text (Wiley, 2011); a monthly read matched to the web phase.
 - [ ] **[Hacking: The Art of Exploitation](https://nostarch.com/releases/hacking2e_release.html)** — Jon Erickson's No Starch Press classic on how exploitation actually works; a monthly read.
 - [ ] **[Ghost in the Wires](https://www.hachettebookgroup.com/titles/kevin-mitnick/ghost-in-the-wires/9780316134477/?lens=little-brown)** — Kevin Mitnick's memoir (Little, Brown); the culture shelf's story of the world's most wanted hacker.
