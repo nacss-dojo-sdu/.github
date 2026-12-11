@@ -1,95 +1,116 @@
-<p align="center"><img src="profile/banner.svg" alt="NACSS DOJO SDU — National Association of Cyber Security Students, Southern Delta University Chapter, Ozoro, Nigeria" width="100%"></p>
+<p align="center"><img src="profile/banner.svg" alt="NACSS DOJO SDU" width="100%"></p>
 
-> *"According to the laws of aerodynamics, the bumblebee cannot fly. Its body is too heavy and its wings are too small. But the bumblebee doesn't know this, so it flies anyway."*
+# Welcome to the NACSS Dojo
 
----
+Welcome to the **NACSS Dojo**, the training wing of the National Association of Cybersecurity Students, Southern Delta University Chapter — a training ground for deshi of this association to build real, hands-on skill in the concrete areas of the field.
 
-## Why a Dojo
+You have entered a dojo. Here, you receive your **white belt**, signifying the beginning of your hacker life. From here, you will learn cybersecurity by diving deep into the core of computing, using that journey to absorb cybersecurity concepts. This will involve melding your mind to your terminal, whispering instructions to the CPU, and strumming bits directly onto networks. That terminal cursor blinking above? It will be your stalwart companion through this adventure as you practice, earn your belts, and, eventually, make perfect.
 
-The bumblebee was told it cannot fly — its body too heavy, its wings too small. It flies anyway. A chapter like ours has been told the same thing, in other words.
+Every dojo has its sensei. Ours is not one person. We source from the best organisations in the world — their ranges, their courses, their standards — and we hold ourselves to their bar. We don't build on casual.
 
-That is why this house is a **dojo**, and not a club: a place of disciplined training, where ability is built rep by rep until the impossible becomes routine. And the training itself has a name — **Shugyō (修行)**, the old word for a warrior's journey of practice: the path every member walks, step by step, from the silicon to the web.
+Enjoy your journey. If you have questions, comments, suggestions, and feedback, bring them to the forum. That is our home.
 
----
-
-## The Doctrine
-
-### We don't build on casual.
-
-We source from the best organisations in the world — their ranges, their courses, their standards, their certifications — and we hold ourselves to their bar.
-
-We are not consumers of technology. We are students measured against global standards, not local comfort. The syllabus is the floor. It is not the ceiling.
+> *"Like the bumblebee, we fly anyway."*
 
 ---
 
-## What We Stand On
+## Your Journey — Next Steps 🫵
 
-### Ranges & Platforms
+Whether you have just started, or have come far, there is always a next step to your journey.
 
-- ✅ **pwn.college**
-- ✅ **TryHackMe**
-- ✅ **Hack The Box**
-- ✅ **OverTheWire**
-- ✅ **picoCTF**
-- ✅ **PortSwigger Web Security Academy**
-- ✅ **CryptoHack**
-- ✅ **CyberDefenders**
-- ✅ **LetsDefend**
+We understand that it is difficult for beginners to have a roadmap — a path to follow in cybersecurity. So from our earnest search, and our rigorous thirst and taste for quality, we are going to be learning from the best of the best.
 
-### Universities & Institutes
+Your roadmap will be forged by these organisations, schools, and platforms, to make you unstoppable:
 
-- ✅ **Harvard University**
-- ✅ **MIT**
-- ✅ **Stanford University**
-- ✅ **Nand2Tetris**
-- ✅ **The Linux Foundation**
-- ✅ **Cisco Networking Academy**
-- ✅ **IETF**
-- ✅ **OWASP**
-- ✅ **CERT/CC**
+- [ ] **pwn.college** — Arizona State University's dojo; core cybersecurity, bottom-up, belt by belt
+- [ ] **TryHackMe** — guided rooms, structured learning paths
+- [ ] **Hack The Box** — real machines, real exploitation
+- [ ] **OverTheWire** — classic wargames, Linux and security fundamentals
+- [ ] **picoCTF** — Carnegie Mellon's capture-the-flag training ground
+- [ ] **PortSwigger Web Security Academy** — the web security standard, from the makers of Burp Suite
+- [ ] **CryptoHack** — cryptography, learned by breaking it
+- [ ] **CyberDefenders** — blue-team investigations and forensics
+- [ ] **LetsDefend** — SOC analyst training, real incident practice
+- [ ] **Harvard University** — CS50 and beyond
+- [ ] **MIT** — open courseware from the source
+- [ ] **Stanford University** — cryptography and systems, world-class
+- [ ] **Nand2Tetris** — build a computer from logic gates up
+- [ ] **The Linux Foundation** — the operating system everything runs on
+- [ ] **Cisco Networking Academy** — networking, properly
+- [ ] **IETF** — the standards the internet itself is built on
+- [ ] **OWASP** — web application security, the industry reference
+- [ ] **CERT/CC** — Carnegie Mellon's incident response authority
+- [ ] **Professor Messer** — certification training, clear and free
+- [ ] **Mozilla — MDN** — the web, documented by its builders
+- [ ] **Google** — security and engineering at scale
+- [ ] **GitHub** — where the world's code lives
+- [ ] **DeepLearning.AI** — AI, taught by its pioneers
 
-### Industry & Standards
+This path will be updated more than frequently as we advance, possibly with new organisations, new ranges, and new standards as we find stronger ones. Nothing here is permanent except the standard: only the best.
 
-- ✅ **Professor Messer**
-- ✅ **Mozilla — MDN**
-- ✅ **Google**
-- ✅ **GitHub**
-- ✅ **DeepLearning.AI**
-
-<sub>Every source, with the full details — [the sourcing list](RESOURCES.md).</sub>
+This is something we are also making, and we hope it will be adopted by self-learners all over.
 
 ---
 
-## The Path, Briefly
+## A Note to the Self-Learner
 
-Our path is the **Shugyō (修行)** — the disciplined training journey, walked bottom-up.
+If you're a self-learner and you are here...
+
+**You've found your succor.**
+
+---
 
 <h3 align="center"><em>"From the silicon, to the web."</em></h3>
 
-- **Pre-requisites**
-- **Pre-beginner**
-- **Step 1 — Computing Fundamentals**
-- **Step 2 — Operating Systems**
-- **Step 3 — Networks**
-- **Step 4 — The Web**
-- **Step 5 — Security Basics**
+---
+
+## After the Dojo
+
+Eventually, hackers continue their journey beyond the dojo, becoming certain in their skills, achieving brown belt status — able to usefully contribute to the cybersecurity industry and academia — before finally graduating to hacking masters: black belts. But this, for now, must happen outside of the dojo. Some suggestions:
+
+- **Capture The Flags (CTFs)** are a great way to practice your hacking skills in a fun and ethical way. Find upcoming events at [ctftime.org](https://ctftime.org).
+- **Wargames** are another great way to practice. Whereas CTFs are short events, wargames are not time-based. See the [wargame nexus](https://github.com/zardus/wargame-nexus).
+- **Other learning platforms**, such as CryptoHack and OST2, will help you explore new topics.
+- **Research:** if you want to get involved with cybersecurity research, start in the forum — that is where our own research lives.
+
+We hope this path will become a standard — adopted by self-learners and associations everywhere.
+
+---
+
+## Contributing
+
+The infrastructure powering the NACSS Dojo is open, and we welcome pull requests and issues. Some materials are internal, because they include solutions and executive records, but the rest can be found on GitHub. If you are an educator, or otherwise someone we trust, and are interested in collaborating, reach us through the forum.
+
+![Director of Research and Innovation](https://img.shields.io/badge/Director-Research%20%26%20Innovation-black?style=for-the-badge)
+
+---
+
+## Tsunagari (繋がり) — Connections
+
+We use a lot of different resources and platforms. Here they are:
+
+- **Forum** — our home *(link when live)*
+- **Lectures on** YouTube
+- **Live Broadcasts on** Twitch
+- **Chat on** Discord
+- **Open Source on** GitHub
+- **Contact us via** Email
+
+*See the full [Resource Index](RESOURCES.md) — every resource we use, in detail.*
+*Walk the [Roadmap](ROADMAP.md) — updated frequently as we advance.*
+
+---
+
+## Sponsors
+
+*Sponsor logos displayed here, on the forum, and on the website, in the standard sponsor wall position.*
+
+---
+
+
 
 ---
 
 ## The Dojo Pages
 
-- **[Welcome](WELCOME.md)** — start here, deshi.
-- **[About](ABOUT.md)** — who we are, the bumblebee story, what drove us, the discipline.
-- **[Activities](ACTIVITIES.md)** — movie nights, CTFs, Math Wars, monthly reads, webinars, Hackesport.
-- **[Roadmap](ROADMAP.md)** — the Shugyō path in detail, updated frequently.
-- **[Resources](RESOURCES.md)** — every source organisation, in full.
-
-Our courses are matched against world standards — CSEC2017 / ABET course mapping, the 23 source organisations, and OECD PISA as Nigeria enters PISA-S in 2027. A deshi's CV is built from proof mapped to these standards, not labels.
-
----
-
-The dojo's internal workings — its law, its ranks, its index, its events — are the association's own. What is public is the standard it trains to.
-
-<h4 align="center">Like the bumblebee, we fly anyway.</h4>
-
-*— nacss-dojo-sdu*
+- **[About](ABOUT.md)** · **[Activities](ACTIVITIES.md)** · **[Roadmap](ROADMAP.md)** · **[Resources](RESOURCES.md)**
