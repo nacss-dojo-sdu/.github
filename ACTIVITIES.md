@@ -69,18 +69,6 @@ On the day of a movie night, the home page carries it like a premiere: a trailer
 
 ---
 
-## The Christmas Carol
-
-**What it is.** The association's carol — the festive gathering that opens the administration's season, and the moment the executives stand before the house and speak plainly about what this dojo is and where it is surging.
-
-**Why it exists.** Every serious house marks its beginnings. The Carol is ours: celebration on the surface, foundation underneath — the address that sets the standard for the administration, delivered to the whole association at once.
-
-**How it runs.** Carol sessions, awards and gift presentations, games and competitions, dinner and refreshments, music and photographs — a full evening, run properly, because how a house celebrates says as much about it as how it trains.
-
-**Who it is for.** The whole association and its guests.
-
----
-
 ## Hackesport
 
 **What it is.** Our Cybersecurity Day — the grand one. The proving ground of the dojo, staged at the middle of the administration, when the deshi have belts, badges and a live record behind them.

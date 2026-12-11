@@ -29,3 +29,7 @@ Beginners everywhere face the same wall: no roadmap, no path, no standard to mea
 Our path is the Shugyō (修行) — disciplined training, walked bottom-up. Our constitution is the Okite (掟). We don't build on casual — we source from the best organisations. Belts are earned by proof. The terminal cursor is our stalwart companion.
 
 > *"From the silicon, to the web."*
+
+## Standards We Match Against
+
+Our courses and training are matched against world standards: the CSEC2017 / ABET alignment from our course mapping, the 23 source organisations, and — as Nigeria benchmarks its education against the world through OECD PISA-S in 2027 — we match our own standard against PISA too. Proof over labels: a deshi's CV is built from evidence mapped to these standards.
