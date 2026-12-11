@@ -56,7 +56,7 @@ We are not consumers of technology. We are students measured against global stan
 - ✅ **GitHub**
 - ✅ **DeepLearning.AI**
 
-<sub>Every source, with the full details — [the sourcing list](RESOURCES.md).</sub>
+<sub>Every source, with the full details — [the sourcing list](../RESOURCES.md).</sub>
 
 ---
 
@@ -73,6 +73,18 @@ Our path is the **Shugyō (修行)** — the disciplined training journey, walke
 - **Step 3 — Networks**
 - **Step 4 — The Web**
 - **Step 5 — Security Basics**
+
+---
+
+## The Dojo Pages
+
+- **[Welcome](../WELCOME.md)** — start here, deshi.
+- **[About](../ABOUT.md)** — who we are, the bumblebee story, what drove us, the discipline.
+- **[Activities](../ACTIVITIES.md)** — movie nights, CTFs, Math Wars, monthly reads, webinars, Hackesport.
+- **[Roadmap](../ROADMAP.md)** — the Shugyō path in detail, updated frequently.
+- **[Resources](../RESOURCES.md)** — every source organisation, in full.
+
+Our courses are matched against world standards — CSEC2017 / ABET course mapping, the 23 source organisations, and OECD PISA as Nigeria enters PISA-S in 2027. A deshi's CV is built from proof mapped to these standards, not labels.
 
 ---
 
