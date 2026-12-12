@@ -44,7 +44,7 @@ Your roadmap will be forged by these organisations, schools, and platforms, to m
 - [ ] **GitHub** — where the world's code lives
 - [ ] **DeepLearning.AI** — AI, taught by its pioneers
 
-This path will be updated more than frequently as we advance, possibly with new organisations, new ranges, and new standards as we find stronger ones. Nothing here is permanent except the standard: only the best.
+*This path will be updated more than frequently as we advance, possibly with new organisations, new ranges, and new standards as we find stronger ones. Nothing here is permanent except the standard: only the best.*
 
 This is something we are also making, and we hope it will be adopted by self-learners all over.
 
