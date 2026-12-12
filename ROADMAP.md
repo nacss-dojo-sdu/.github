@@ -96,4 +96,5 @@ The path is written. The law is written. The ranks are earned, never given.
 
 ## Standards & CV
 
-Courses matched against CSEC2017/ABET world equivalents (course mapping, 73 courses); association standard also matched against OECD PISA as Nigeria enters PISA-S 2027. Deshi CVs built from proof mapped to these standards.
+Courses matched against CSEC2017/ABET world equivalents (course mapping, 73 courses); association standard also matched against OECD PISA as Nigeria enters PISA-S 2027. Deshi CVs built from proof mapped to these standards.**Our courses are standard: we are using OECD PISA, we are using ABET, we are using ACM/IEEE CSEC2017, and the 23 source organisations — see [Standards](STANDARDS.md) for the course-by-course table, 100 level to final year.**
+

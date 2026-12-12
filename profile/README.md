@@ -12,6 +12,9 @@ Enjoy your journey. If you have questions, comments, suggestions, and feedback, 
 
 > *"Like the bumblebee, we fly anyway."*
 
+**Our courses are standard: we are using OECD PISA, we are using ABET, we are using ACM/IEEE CSEC2017, and the 23 source organisations — see [Standards](../STANDARDS.md) for the course-by-course table, 100 level to final year.**
+
+
 ---
 
 ## Your Journey — Next Steps 🫵

@@ -32,4 +32,5 @@ Our path is the Shugyō (修行) — disciplined training, walked bottom-up. Our
 
 ## Standards We Match Against
 
-Our courses and training are matched against world standards: the CSEC2017 / ABET alignment from our course mapping, the 23 source organisations, and — as Nigeria benchmarks its education against the world through OECD PISA-S in 2027 — we match our own standard against PISA too. Proof over labels: a deshi's CV is built from evidence mapped to these standards.
+Our courses and training are matched against world standards: the CSEC2017 / ABET alignment from our course mapping, the 23 source organisations, and — as Nigeria benchmarks its education against the world through OECD PISA-S in 2027 — we match our own standard against PISA too. Proof over labels: a deshi's CV is built from evidence mapped to these standards.**Our courses are standard: we are using OECD PISA, we are using ABET, we are using ACM/IEEE CSEC2017, and the 23 source organisations — see [Standards](STANDARDS.md) for the course-by-course table, 100 level to final year.**
+
